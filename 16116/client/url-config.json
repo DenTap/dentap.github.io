@@ -1,8 +1,8 @@
 [
   {
     "region": "CIS",
-    "cdnUrl": "https://dentap.github.io/16116/",
-    "cdnBackupUrl": "https://dentap.github.io/16116/",
+    "cdnUrl": "https://forum-knivirussia.ru/16116/",
+    "cdnBackupUrl": "https://forum-knivirussia.ru/16116/",
     "donateUrl": "https://blackrussia.online/",
     "paymentMarketVerificationUrl": "https://verify-payment.blackrussia.online/",
     "paymentRustoreVerificationUrl": "https://verify-payment.blackrussia.online/rustore/",
@@ -25,8 +25,8 @@
   },
   {
     "region": "WORLD",
-    "cdnUrl": "https://dentap.github.io/16116/",
-    "cdnBackupUrl": "https://dentap.github.io/16116/",
+    "cdnUrl": "https://forum-knivirussia.ru/16116/",
+    "cdnBackupUrl": "https://forum-knivirussia.ru/16116/",
     "donateUrl": "https://black-russia.com/",
     "paymentMarketVerificationUrl": "https://verify-pay.black-russia.com/",
     "paymentRustoreVerificationUrl": "https://verify-pay.black-russia.com/rustore/",
