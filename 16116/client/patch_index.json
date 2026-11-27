@@ -1,0 +1,4773 @@
+{
+    "android_version": 1611,
+    "files": [
+        {
+            "crc_xxhashct": 2095762170,
+            "filesize": 1101893,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "launcher.bpc",
+            "rule_file": "loader.video"
+        },
+        {
+            "crc_xxhashct": 2222011519,
+            "filesize": 10027867,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/video/launcher_video.zip",
+            "rule_file": "loader.video"
+        },
+        {
+            "crc_xxhashct": 3906497414,
+            "filesize": 118715928,
+            "link": "files_35935_68aeb9de_1794299860590_express",
+            "path": "launcher.apk",
+            "rule_file": "android.site"
+        },
+        {
+            "crc_xxhashct": 2988308378,
+            "filesize": 79516831,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/br_tex_cars_01_nologo.etc2.bpc",
+            "rule_file": "nologo.etc2"
+        },
+        {
+            "crc_xxhashct": 2050515522,
+            "filesize": 327121,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/br_tex_cars_01_nologo.etc2.bpc.tmb",
+            "rule_file": "nologo.etc2"
+        },
+        {
+            "crc_xxhashct": 2209790240,
+            "filesize": 49608078,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_gui_nologo.etc2.bpc",
+            "rule_file": "nologo.etc2"
+        },
+        {
+            "crc_xxhashct": 4190352339,
+            "filesize": 319495,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_gui_nologo.etc2.bpc.tmb",
+            "rule_file": "nologo.etc2"
+        },
+        {
+            "crc_xxhashct": 3692323971,
+            "filesize": 108060961,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/br_tex_cars_01_nologo.astc.bpc",
+            "rule_file": "nologo.astc"
+        },
+        {
+            "crc_xxhashct": 1865462681,
+            "filesize": 384261,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/br_tex_cars_01_nologo.astc.bpc.tmb",
+            "rule_file": "nologo.astc"
+        },
+        {
+            "crc_xxhashct": 2405629282,
+            "filesize": 49456516,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_gui_nologo.astc.bpc",
+            "rule_file": "nologo.astc"
+        },
+        {
+            "crc_xxhashct": 3994884515,
+            "filesize": 366928,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_gui_nologo.astc.bpc.tmb",
+            "rule_file": "nologo.astc"
+        },
+        {
+            "crc_xxhashct": 791885695,
+            "filesize": 282682942,
+            "link": "files_35767_042d1938_1793946686992_express",
+            "path": "mesh/br_cars_01_nologo.bpc",
+            "rule_file": "nologo"
+        },
+        {
+            "crc_xxhashct": 875603874,
+            "filesize": 17362684,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_bp_events.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1550264012,
+            "filesize": 33755,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_bp_events.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2041454657,
+            "filesize": 154096660,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_01.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3196035005,
+            "filesize": 1301475,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_01.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1512900175,
+            "filesize": 53459137,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_02.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 349049543,
+            "filesize": 151487,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_02.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2029486985,
+            "filesize": 13776699,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_acc_01.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2410386148,
+            "filesize": 98399,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_acc_01.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3929842824,
+            "filesize": 32563,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_cars_winter.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 38794247,
+            "filesize": 253,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_cars_winter.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 961628316,
+            "filesize": 246444,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_generic.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1444315346,
+            "filesize": 14557,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_generic.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 4292481671,
+            "filesize": 95021489,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/br_tex_interiors.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 4136134227,
+            "filesize": 337407,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/br_tex_interiors.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1572158254,
+            "filesize": 755142,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_legacy_smp.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 808501189,
+            "filesize": 29501,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_legacy_smp.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1052978390,
+            "filesize": 35763340,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_LOD_01.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3642276997,
+            "filesize": 171604,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_LOD_01.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1491396013,
+            "filesize": 95726952,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_main.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 582908261,
+            "filesize": 953083,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_main.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 493612096,
+            "filesize": 19047971,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_mobile.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2956124020,
+            "filesize": 319730,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_mobile.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3513694912,
+            "filesize": 9770049,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/br_tex_patent.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3005254939,
+            "filesize": 66084,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/br_tex_patent.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3289782232,
+            "filesize": 15392169,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_racetrack.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2646938131,
+            "filesize": 50350,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_racetrack.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 463125134,
+            "filesize": 127325376,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_skins_01.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 492731478,
+            "filesize": 494205,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_skins_01.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1628816437,
+            "filesize": 1405100,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_txd.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2724487916,
+            "filesize": 26988,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_txd.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1994961113,
+            "filesize": 26426508,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_uzniy.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3906600377,
+            "filesize": 66967,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_uzniy.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3198143510,
+            "filesize": 1192523,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/BugFix.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1321506167,
+            "filesize": 5107,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/BugFix.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3922281918,
+            "filesize": 12765256,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Characters.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3922124761,
+            "filesize": 21436,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Characters.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1635246211,
+            "filesize": 3235422,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_Autumn.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2698004232,
+            "filesize": 16341,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_Autumn.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3163636575,
+            "filesize": 13207716,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_Casino.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3481774051,
+            "filesize": 40717,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_Casino.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 57953842,
+            "filesize": 3302775,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_PortJob.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2244871131,
+            "filesize": 8878,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_PortJob.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 217027365,
+            "filesize": 1818190,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/event_9may_25.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 4214473871,
+            "filesize": 2956,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/event_9may_25.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3834122928,
+            "filesize": 704072,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP23_tfs.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2672150840,
+            "filesize": 2062,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP23_tfs.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2825909317,
+            "filesize": 734633,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP27.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2645257273,
+            "filesize": 3811,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP27.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2495169698,
+            "filesize": 532538,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP28.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 4049066490,
+            "filesize": 2484,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP28.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1921017145,
+            "filesize": 484665,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP29.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 400010895,
+            "filesize": 2198,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP29.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1427569812,
+            "filesize": 765857,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP30.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 480372126,
+            "filesize": 4965,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP30.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 492994837,
+            "filesize": 7771079,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/Event_Cyberfarm.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1288486611,
+            "filesize": 19488,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/Event_Cyberfarm.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2995335758,
+            "filesize": 534629,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Grom.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1852330529,
+            "filesize": 2003,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Grom.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2843026754,
+            "filesize": 9518559,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_H25.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3491715876,
+            "filesize": 19096,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_H25.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 4129289299,
+            "filesize": 13208508,
+            "link": "files_35935_2ba10254_1794232535780_express",
+            "path": "textures/Event_Halloween26.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2204385516,
+            "filesize": 37491,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Halloween26.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1911391377,
+            "filesize": 6748508,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_NY26.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3357658469,
+            "filesize": 22511,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_NY26.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1266658851,
+            "filesize": 2225352,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest1.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3164436954,
+            "filesize": 5079,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest1.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2042334208,
+            "filesize": 11096872,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest2.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2347177275,
+            "filesize": 33119,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest2.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2669380159,
+            "filesize": 329013,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest3.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1370351864,
+            "filesize": 3277,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest3.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1228443031,
+            "filesize": 112855,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest4.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2523550223,
+            "filesize": 463,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest4.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1855077826,
+            "filesize": 167546,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest5.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3198128268,
+            "filesize": 2211,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest5.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1271309554,
+            "filesize": 192981,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season1.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3712791297,
+            "filesize": 679,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season1.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3760317675,
+            "filesize": 1036058,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season4.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 941001188,
+            "filesize": 2957,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season4.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 61434757,
+            "filesize": 1107929,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season5.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2764086379,
+            "filesize": 3896,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season5.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 826529049,
+            "filesize": 1231928,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season6.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2351326999,
+            "filesize": 4842,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season6.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2170326461,
+            "filesize": 1175258,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Valentin26.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2839361096,
+            "filesize": 1802,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Valentin26.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1640672666,
+            "filesize": 79807,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_World_Cup.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 653949664,
+            "filesize": 701,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_World_Cup.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1970268256,
+            "filesize": 523180614,
+            "link": "files_35935_68aeb9de_1794313363119_express",
+            "path": "textures/gui_textures.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 772441165,
+            "filesize": 1072428,
+            "link": "files_35935_68aeb9de_1794313363119_express",
+            "path": "textures/gui_textures.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 3631361582,
+            "filesize": 4372935,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Gun_store.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1977211537,
+            "filesize": 9317,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Gun_store.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1553984019,
+            "filesize": 33462932,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Interiors.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1943015100,
+            "filesize": 12957,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Interiors.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 787195935,
+            "filesize": 35503254,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Level_Garel.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1396231066,
+            "filesize": 71547,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Level_Garel.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 1319461794,
+            "filesize": 106146605,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Roads3-0.astc.bpc",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 2458039788,
+            "filesize": 727502,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Roads3-0.astc.bpc.tmb",
+            "rule_file": "astc"
+        },
+        {
+            "crc_xxhashct": 89666253,
+            "filesize": 12310997,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_bp_events.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1528402465,
+            "filesize": 28720,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_bp_events.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2734375177,
+            "filesize": 139722742,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_01.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3383449565,
+            "filesize": 1097302,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_01.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1522605426,
+            "filesize": 44956661,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_02.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3535297675,
+            "filesize": 127701,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_02.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1333828723,
+            "filesize": 12687954,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_acc_01.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 191245775,
+            "filesize": 83565,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_acc_01.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1216804641,
+            "filesize": 32260,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_cars_winter.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1311610179,
+            "filesize": 219,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_cars_winter.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 870235461,
+            "filesize": 262122,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_generic.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 653947108,
+            "filesize": 12803,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_generic.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 4040814133,
+            "filesize": 91554925,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/br_tex_interiors.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 4185215216,
+            "filesize": 285337,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/br_tex_interiors.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 898069042,
+            "filesize": 703208,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_legacy_smp.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 4263562540,
+            "filesize": 25048,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_legacy_smp.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2115771152,
+            "filesize": 27739683,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_LOD_01.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 251153367,
+            "filesize": 145653,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_LOD_01.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2257127301,
+            "filesize": 82509208,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_main.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2827049427,
+            "filesize": 804388,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_main.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3889509659,
+            "filesize": 19297057,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_mobile.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2718927488,
+            "filesize": 61624,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_mobile.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2185379971,
+            "filesize": 8033819,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/br_tex_patent.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3265424998,
+            "filesize": 56438,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/br_tex_patent.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2845482530,
+            "filesize": 13208875,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_racetrack.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3788334586,
+            "filesize": 42707,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_racetrack.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1833554764,
+            "filesize": 99885670,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_skins_01.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1324075119,
+            "filesize": 417931,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_skins_01.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 412517936,
+            "filesize": 1911955,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_txd.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 345864639,
+            "filesize": 23156,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_txd.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3312648873,
+            "filesize": 18130089,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_uzniy.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 629049310,
+            "filesize": 57476,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_uzniy.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2462780271,
+            "filesize": 1134006,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/BugFix.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 193465399,
+            "filesize": 4334,
+            "link": "files_35562_fa7171eb_1793606656345_express",
+            "path": "textures/BugFix.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1926485055,
+            "filesize": 10749706,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Characters.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1202659663,
+            "filesize": 18228,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Characters.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 433195034,
+            "filesize": 4549242,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_Autumn.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 4200901462,
+            "filesize": 14051,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_Autumn.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3044580828,
+            "filesize": 11866499,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_Casino.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 4095393760,
+            "filesize": 34516,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_Casino.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 571524685,
+            "filesize": 2675681,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_PortJob.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 756783907,
+            "filesize": 7561,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/DLC_PortJob.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3128331679,
+            "filesize": 1550358,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/event_9may_25.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1887047560,
+            "filesize": 2509,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/event_9may_25.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2086447339,
+            "filesize": 695017,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP23_tfs.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2347243185,
+            "filesize": 1747,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP23_tfs.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3386428673,
+            "filesize": 692800,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP27.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1696443227,
+            "filesize": 3238,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP27.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 821273501,
+            "filesize": 487023,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP28.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1712579752,
+            "filesize": 2104,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP28.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3701568206,
+            "filesize": 419979,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP29.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2616647940,
+            "filesize": 1870,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP29.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2637955055,
+            "filesize": 838204,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP30.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2790424926,
+            "filesize": 4215,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_BP30.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 603883819,
+            "filesize": 8509176,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/Event_Cyberfarm.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 4283697962,
+            "filesize": 16494,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/Event_Cyberfarm.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3996503308,
+            "filesize": 400778,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Grom.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3922298281,
+            "filesize": 1706,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Grom.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1734361058,
+            "filesize": 9488134,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_H25.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 654476775,
+            "filesize": 16286,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_H25.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2837241756,
+            "filesize": 13609046,
+            "link": "files_35767_3770a663_1794207506155_express",
+            "path": "textures/Event_Halloween26.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1272870723,
+            "filesize": 32063,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Halloween26.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 14073023,
+            "filesize": 6363892,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_NY26.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2257905354,
+            "filesize": 19199,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_NY26.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2589001042,
+            "filesize": 2360439,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest1.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 7155216,
+            "filesize": 4299,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest1.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2286805205,
+            "filesize": 9755086,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest2.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2549092329,
+            "filesize": 28046,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest2.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 84044664,
+            "filesize": 366012,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest3.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 292462069,
+            "filesize": 2793,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest3.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3909924198,
+            "filesize": 93286,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest4.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1829698457,
+            "filesize": 394,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest4.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3145761489,
+            "filesize": 138227,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest5.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3646708154,
+            "filesize": 1888,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Quest5.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 573463287,
+            "filesize": 148866,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season1.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3732971682,
+            "filesize": 576,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season1.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3733072174,
+            "filesize": 979061,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season4.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 527722336,
+            "filesize": 2488,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season4.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 107669622,
+            "filesize": 1254974,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season5.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2473988958,
+            "filesize": 3324,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season5.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1362423923,
+            "filesize": 1177494,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season6.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3985358229,
+            "filesize": 4176,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Season6.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3791947395,
+            "filesize": 1129475,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Valentin26.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3325553936,
+            "filesize": 1538,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_Valentin26.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1496507380,
+            "filesize": 80059,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_World_Cup.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3988710760,
+            "filesize": 590,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Event_World_Cup.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1970268256,
+            "filesize": 523180614,
+            "link": "files_35935_68aeb9de_1794313363119_express",
+            "path": "textures/gui_textures.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 772441165,
+            "filesize": 1072428,
+            "link": "files_35935_68aeb9de_1794313363119_express",
+            "path": "textures/gui_textures.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 3198759647,
+            "filesize": 3905148,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Gun_store.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1610041950,
+            "filesize": 7829,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Gun_store.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2935342235,
+            "filesize": 33206063,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Interiors.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 348687175,
+            "filesize": 10961,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Interiors.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 256317791,
+            "filesize": 31873009,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Level_Garel.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 953786777,
+            "filesize": 61126,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Level_Garel.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1467504949,
+            "filesize": 96201603,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Roads3-0.etc2.bpc",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 1582109343,
+            "filesize": 637942,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/Roads3-0.etc2.bpc.tmb",
+            "rule_file": "etc2"
+        },
+        {
+            "crc_xxhashct": 2448018862,
+            "filesize": 119394285,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "audio/audiostream/streams.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 174448053,
+            "filesize": 7322641,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "audio/samples/GENERIC.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1029193956,
+            "filesize": 162767,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "audio/samples/STEPS.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3015100814,
+            "filesize": 60881542,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "audio/samples/VEHICLE.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 444795132,
+            "filesize": 7023371,
+            "link": "files_35935_2ba10254_1794232535780_express",
+            "path": "common.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3885179543,
+            "filesize": 4368611,
+            "link": "files_35935_68aeb9de_1794299860590_express",
+            "path": "gui.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2903129230,
+            "filesize": 447078,
+            "link": "files_35935_68aeb9de_1794313363119_express",
+            "path": "jsons/client-jsons.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2354935138,
+            "filesize": 423849,
+            "link": "files_35935_68aeb9de_1794313363119_express",
+            "path": "jsons/en/client-jsons.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3171964320,
+            "filesize": 426404,
+            "link": "files_35935_68aeb9de_1794313363119_express",
+            "path": "jsons/pt-br/client-jsons.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3430051959,
+            "filesize": 10306731,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/br_accessories_01.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1102848559,
+            "filesize": 4880560,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/br_anim.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1864090954,
+            "filesize": 12674942,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "mesh/br_bp_events.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3797644214,
+            "filesize": 37933353,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "mesh/br_collision.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 295209716,
+            "filesize": 39108,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/br_common.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 245191264,
+            "filesize": 85126099,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/br_hotfix.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2302736705,
+            "filesize": 583373,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/br_legacy_smp.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3528168723,
+            "filesize": 64065714,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "mesh/br_map_00.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2160701972,
+            "filesize": 101533451,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "mesh/br_map_01.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1823878702,
+            "filesize": 166351116,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/br_map_02.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1221991292,
+            "filesize": 17389402,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/br_racetrack.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1682826815,
+            "filesize": 133550934,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/br_skins_01.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2495636921,
+            "filesize": 3424090,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "mesh/BugFix.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2931416164,
+            "filesize": 202348,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/DLC_Autumn.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1380910363,
+            "filesize": 5007443,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/DLC_Casino.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3944125493,
+            "filesize": 8752908,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/DLC_PortJob.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3404067920,
+            "filesize": 1089606,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_9may26.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 478040658,
+            "filesize": 510228,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_BP23_tfs.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2009448445,
+            "filesize": 626630,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_BP27.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2239904499,
+            "filesize": 471577,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_BP28.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3177351910,
+            "filesize": 403323,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_BP29.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1795427013,
+            "filesize": 616193,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_BP30.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1740892273,
+            "filesize": 9659602,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Cyberfarm.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2945212047,
+            "filesize": 348984,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Grom.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 750086108,
+            "filesize": 19114983,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_H25.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 318670690,
+            "filesize": 2443181,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_H25_Old.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1141992131,
+            "filesize": 16902713,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Halloween26.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2384687693,
+            "filesize": 31213080,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_NY26.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 4247624318,
+            "filesize": 12690433,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_NY26_Old.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 4150571359,
+            "filesize": 4147044,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Quest1.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 4272647741,
+            "filesize": 25621651,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Quest2.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3173824333,
+            "filesize": 638486,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Quest3.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2296678888,
+            "filesize": 54267,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Quest4.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 500751829,
+            "filesize": 568042,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Quest5.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1325428968,
+            "filesize": 35728,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Quest_Port_Old.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1938421650,
+            "filesize": 117315,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Season1.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 904145330,
+            "filesize": 8234992,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Season4.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 993376246,
+            "filesize": 934568,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Season5.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2506237758,
+            "filesize": 761112,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Season6.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 367788666,
+            "filesize": 2529267,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Valentin26.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 4057647155,
+            "filesize": 20057,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_Valentin26_Old.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3396624223,
+            "filesize": 92673,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Event_World_Cup.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1102878069,
+            "filesize": 2321,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/FTUE.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1092826128,
+            "filesize": 3957925,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Gun_store.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 4045498659,
+            "filesize": 5776030,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Interiors.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1621414718,
+            "filesize": 97224918,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Level_Garel.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 924823643,
+            "filesize": 3626285,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "mesh/Revert_NY26.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1983041912,
+            "filesize": 267426660,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "mesh/Roads3-0.bpc",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2189069416,
+            "filesize": 226146,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/accessories/img_event_item_9may.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 4022359529,
+            "filesize": 173108,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/accessories/img_vinyl_9may.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 591776220,
+            "filesize": 3975278,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/backgrounds/bg_start_screen.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1583237673,
+            "filesize": 219628,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/pictures/img_100378.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 832384178,
+            "filesize": 494179,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/pictures/img_case_event20.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 2634831081,
+            "filesize": 483200,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/pictures/img_case_event21.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1344978968,
+            "filesize": 105829,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/pictures/img_main_raceDerby.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 176990209,
+            "filesize": 173849,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/pictures/img_raceDerby.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 3221157995,
+            "filesize": 6027,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "resources/images/pictures/logobrtashkent.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1746601662,
+            "filesize": 98186188,
+            "link": "files_35641_2a742984_1793713069512_express",
+            "path": "resources/video/video.zip",
+            "rule_file": "base"
+        },
+        {
+            "crc_xxhashct": 1459494228,
+            "filesize": 284192795,
+            "link": "files_35767_042d1938_1793946686992_express",
+            "path": "mesh/br_cars_01.bpc",
+            "rule_file": "with.logo"
+        },
+        {
+            "crc_xxhashct": 555009824,
+            "filesize": 109575559,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/br_tex_cars_01.astc.bpc",
+            "rule_file": "with.logo.astc"
+        },
+        {
+            "crc_xxhashct": 3104384367,
+            "filesize": 430400,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/br_tex_cars_01.astc.bpc.tmb",
+            "rule_file": "with.logo.astc"
+        },
+        {
+            "crc_xxhashct": 1569668763,
+            "filesize": 49475135,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_gui.astc.bpc",
+            "rule_file": "with.logo.astc"
+        },
+        {
+            "crc_xxhashct": 1958318772,
+            "filesize": 366614,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_gui.astc.bpc.tmb",
+            "rule_file": "with.logo.astc"
+        },
+        {
+            "crc_xxhashct": 3871600166,
+            "filesize": 81655074,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/br_tex_cars_01.etc2.bpc",
+            "rule_file": "with.logo.etc2"
+        },
+        {
+            "crc_xxhashct": 2648200136,
+            "filesize": 366836,
+            "link": "files_35680_aed134f0_1793865641869_express",
+            "path": "textures/br_tex_cars_01.etc2.bpc.tmb",
+            "rule_file": "with.logo.etc2"
+        },
+        {
+            "crc_xxhashct": 4118445534,
+            "filesize": 49626691,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_gui.etc2.bpc",
+            "rule_file": "with.logo.etc2"
+        },
+        {
+            "crc_xxhashct": 514771379,
+            "filesize": 319667,
+            "link": "files_35367_cc20ab7b_1793174673605",
+            "path": "textures/br_tex_gui.etc2.bpc.tmb",
+            "rule_file": "with.logo.etc2"
+        }
+    ],
+    "filesize": 1176668933002,
+    "forced_download_ios": false,
+    "forced_download_market": false,
+    "forced_download_pc": false,
+    "forced_download_rustore": false,
+    "forced_download_site": false,
+    "hash_commit": "35935_68aeb9de_1794313363119",
+    "ios_version": 0,
+    "link": "files_35935_68aeb9de_1794313363119",
+    "patches": [
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35382_b3f6bdca_1793197467551",
+            "hash_commit_initial": "35367_cc20ab7b_1793174673605",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 744868854,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2729835374,
+                            "filesize": 39661388,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 106669549,
+                            "size_before_apply": 106635517
+                        }
+                    ],
+                    "filesize": 38279781,
+                    "link": "patches_35382_b3f6bdca_1793197467551/patch_35382_b3f6bdca_1793197467551_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 1395643445,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3935997399,
+                            "filesize": 844581,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01_nologo.bpc",
+                            "size_after_apply": 282077405,
+                            "size_before_apply": 282077501
+                        }
+                    ],
+                    "filesize": 704461,
+                    "link": "patches_35382_b3f6bdca_1793197467551/patch_35382_b3f6bdca_1793197467551_nologo.zip",
+                    "renames": [],
+                    "rule_file": "nologo"
+                },
+                {
+                    "crc_xxhashct": 3058096206,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3535536285,
+                            "filesize": 158562,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13207874,
+                            "size_before_apply": 13208508
+                        }
+                    ],
+                    "filesize": 155572,
+                    "link": "patches_35382_b3f6bdca_1793197467551/patch_35382_b3f6bdca_1793197467551_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 3835462759,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2837241756,
+                            "filesize": 183414,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13609046,
+                            "size_before_apply": 13555787
+                        }
+                    ],
+                    "filesize": 180085,
+                    "link": "patches_35382_b3f6bdca_1793197467551/patch_35382_b3f6bdca_1793197467551_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 2902022156,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2776994964,
+                            "filesize": 280040,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4642148,
+                            "size_before_apply": 4649428
+                        }
+                    ],
+                    "filesize": 217624,
+                    "link": "patches_35382_b3f6bdca_1793197467551/patch_35382_b3f6bdca_1793197467551_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                },
+                {
+                    "crc_xxhashct": 1699298991,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2595023144,
+                            "filesize": 888657,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01.bpc",
+                            "size_after_apply": 283580294,
+                            "size_before_apply": 283580367
+                        }
+                    ],
+                    "filesize": 748119,
+                    "link": "patches_35382_b3f6bdca_1793197467551/patch_35382_b3f6bdca_1793197467551_with.logo.zip",
+                    "renames": [],
+                    "rule_file": "with.logo"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35427_dce60bff_1793258878718",
+            "hash_commit_initial": "35382_b3f6bdca_1793197467551",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 3264405263,
+                    "files": [
+                        {
+                            "crc_xxhashct": 515659434,
+                            "filesize": 35093683,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 106678769,
+                            "size_before_apply": 106669549
+                        }
+                    ],
+                    "filesize": 33931180,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 3140058298,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1428619055,
+                            "filesize": 213963,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.etc2.bpc",
+                            "size_after_apply": 79507627,
+                            "size_before_apply": 79507649
+                        }
+                    ],
+                    "filesize": 142814,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_nologo.etc2.zip",
+                    "renames": [],
+                    "rule_file": "nologo.etc2"
+                },
+                {
+                    "crc_xxhashct": 1852075647,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2125810859,
+                            "filesize": 256330,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.astc.bpc",
+                            "size_after_apply": 108052391,
+                            "size_before_apply": 108052359
+                        },
+                        {
+                            "crc_xxhashct": 2056437622,
+                            "filesize": 1055,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.astc.bpc.tmb",
+                            "size_after_apply": 384263,
+                            "size_before_apply": 384263
+                        }
+                    ],
+                    "filesize": 184631,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_nologo.astc.zip",
+                    "renames": [],
+                    "rule_file": "nologo.astc"
+                },
+                {
+                    "crc_xxhashct": 1246693768,
+                    "files": [
+                        {
+                            "crc_xxhashct": 121242631,
+                            "filesize": 1371459,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01_nologo.bpc",
+                            "size_after_apply": 282201794,
+                            "size_before_apply": 282077405
+                        }
+                    ],
+                    "filesize": 1236298,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_nologo.zip",
+                    "renames": [],
+                    "rule_file": "nologo"
+                },
+                {
+                    "crc_xxhashct": 1622158295,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4129289299,
+                            "filesize": 159196,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13208508,
+                            "size_before_apply": 13207874
+                        }
+                    ],
+                    "filesize": 156625,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 3057745754,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2913401740,
+                            "filesize": 269040,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.astc.bpc",
+                            "size_after_apply": 109568461,
+                            "size_before_apply": 109568429
+                        },
+                        {
+                            "crc_xxhashct": 1227088107,
+                            "filesize": 1311,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.astc.bpc.tmb",
+                            "size_after_apply": 430403,
+                            "size_before_apply": 430403
+                        }
+                    ],
+                    "filesize": 187737,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_with.logo.astc.zip",
+                    "renames": [],
+                    "rule_file": "with.logo.astc"
+                },
+                {
+                    "crc_xxhashct": 1599776709,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1842916433,
+                            "filesize": 6278309,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "common.bpc",
+                            "size_after_apply": 7022970,
+                            "size_before_apply": 7022969
+                        },
+                        {
+                            "crc_xxhashct": 2067745408,
+                            "filesize": 56899,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4642323,
+                            "size_before_apply": 4642148
+                        }
+                    ],
+                    "filesize": 6271106,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                },
+                {
+                    "crc_xxhashct": 2113580328,
+                    "files": [
+                        {
+                            "crc_xxhashct": 579863527,
+                            "filesize": 1364760,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01.bpc",
+                            "size_after_apply": 283704212,
+                            "size_before_apply": 283580294
+                        }
+                    ],
+                    "filesize": 1221842,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_with.logo.zip",
+                    "renames": [],
+                    "rule_file": "with.logo"
+                },
+                {
+                    "crc_xxhashct": 160874222,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4170804900,
+                            "filesize": 227759,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.etc2.bpc",
+                            "size_after_apply": 81647247,
+                            "size_before_apply": 81647269
+                        }
+                    ],
+                    "filesize": 147444,
+                    "link": "patches_35427_dce60bff_1793258878718/patch_35427_dce60bff_1793258878718_with.logo.etc2.zip",
+                    "renames": [],
+                    "rule_file": "with.logo.etc2"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35429_fd01d09f_1793285160678",
+            "hash_commit_initial": "35427_dce60bff_1793258878718",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 2842900924,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1937796801,
+                            "filesize": 33989040,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 101038303,
+                            "size_before_apply": 106678769
+                        }
+                    ],
+                    "filesize": 32478269,
+                    "link": "patches_35429_fd01d09f_1793285160678/patch_35429_fd01d09f_1793285160678_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 3058096206,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3535536285,
+                            "filesize": 158562,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13207874,
+                            "size_before_apply": 13208508
+                        }
+                    ],
+                    "filesize": 155572,
+                    "link": "patches_35429_fd01d09f_1793285160678/patch_35429_fd01d09f_1793285160678_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 1942268811,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3273742692,
+                            "filesize": 4872814,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "common.bpc",
+                            "size_after_apply": 7022968,
+                            "size_before_apply": 7022970
+                        },
+                        {
+                            "crc_xxhashct": 2872537737,
+                            "filesize": 210729,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4642506,
+                            "size_before_apply": 4642323
+                        }
+                    ],
+                    "filesize": 4991416,
+                    "link": "patches_35429_fd01d09f_1793285160678/patch_35429_fd01d09f_1793285160678_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35427_fd01d09f_1793258878718",
+            "hash_commit_initial": "35429_fd01d09f_1793285160678",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 1622158295,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4129289299,
+                            "filesize": 159196,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13208508,
+                            "size_before_apply": 13207874
+                        }
+                    ],
+                    "filesize": 156625,
+                    "link": "patches_35427_fd01d09f_1793258878718/patch_35427_fd01d09f_1793258878718_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 1877298819,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1842916433,
+                            "filesize": 4872816,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "common.bpc",
+                            "size_after_apply": 7022970,
+                            "size_before_apply": 7022968
+                        },
+                        {
+                            "crc_xxhashct": 2067745408,
+                            "filesize": 210546,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4642323,
+                            "size_before_apply": 4642506
+                        }
+                    ],
+                    "filesize": 4991092,
+                    "link": "patches_35427_fd01d09f_1793258878718/patch_35427_fd01d09f_1793258878718_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35429_f2c2d495_1793291592834",
+            "hash_commit_initial": "35427_fd01d09f_1793258878718",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 1892683694,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1348175823,
+                            "filesize": 37669639,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 106676125,
+                            "size_before_apply": 101038303
+                        }
+                    ],
+                    "filesize": 36048030,
+                    "link": "patches_35429_f2c2d495_1793291592834/patch_35429_f2c2d495_1793291592834_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 1942268811,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3273742692,
+                            "filesize": 4872814,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "common.bpc",
+                            "size_after_apply": 7022968,
+                            "size_before_apply": 7022970
+                        },
+                        {
+                            "crc_xxhashct": 2872537737,
+                            "filesize": 210729,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4642506,
+                            "size_before_apply": 4642323
+                        }
+                    ],
+                    "filesize": 4991416,
+                    "link": "patches_35429_f2c2d495_1793291592834/patch_35429_f2c2d495_1793291592834_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35429_c806df9f_1793369226218",
+            "hash_commit_initial": "35429_f2c2d495_1793291592834",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 1479753716,
+                    "files": [
+                        {
+                            "crc_xxhashct": 852398125,
+                            "filesize": 45881706,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 101051611,
+                            "size_before_apply": 106676125
+                        }
+                    ],
+                    "filesize": 44102046,
+                    "link": "patches_35429_c806df9f_1793369226218/patch_35429_c806df9f_1793369226218_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 3390265499,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1037135381,
+                            "filesize": 3362874,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 570207313,
+                            "size_before_apply": 570242332
+                        },
+                        {
+                            "crc_xxhashct": 4024468179,
+                            "filesize": 168316,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1095988,
+                            "size_before_apply": 1095146
+                        }
+                    ],
+                    "filesize": 3251610,
+                    "link": "patches_35429_c806df9f_1793369226218/patch_35429_c806df9f_1793369226218_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 3387980721,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1037135381,
+                            "filesize": 3362874,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 570207313,
+                            "size_before_apply": 570242332
+                        },
+                        {
+                            "crc_xxhashct": 4024468179,
+                            "filesize": 168316,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1095988,
+                            "size_before_apply": 1095146
+                        }
+                    ],
+                    "filesize": 3251610,
+                    "link": "patches_35429_c806df9f_1793369226218/patch_35429_c806df9f_1793369226218_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 107278708,
+                    "files": [
+                        {
+                            "crc_xxhashct": 563198009,
+                            "filesize": 318524,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4649887,
+                            "size_before_apply": 4642506
+                        },
+                        {
+                            "crc_xxhashct": 2614419710,
+                            "filesize": 80558,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 447826,
+                            "size_before_apply": 459996
+                        },
+                        {
+                            "crc_xxhashct": 1797472235,
+                            "filesize": 62641,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 424133,
+                            "size_before_apply": 435597
+                        },
+                        {
+                            "crc_xxhashct": 639961674,
+                            "filesize": 64593,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 426731,
+                            "size_before_apply": 438656
+                        }
+                    ],
+                    "filesize": 435257,
+                    "link": "patches_35429_c806df9f_1793369226218/patch_35429_c806df9f_1793369226218_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35562_fa7171eb_1793606656345",
+            "hash_commit_initial": "35429_c806df9f_1793369226218",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 591913128,
+                    "files": [
+                        {
+                            "crc_xxhashct": 56383807,
+                            "filesize": 29379468,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 101053007,
+                            "size_before_apply": 101051611
+                        }
+                    ],
+                    "filesize": 27795072,
+                    "link": "patches_35562_fa7171eb_1793606656345/patch_35562_fa7171eb_1793606656345_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 2890274978,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3198143510,
+                            "filesize": 157675,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/BugFix.astc.bpc",
+                            "size_after_apply": 1192523,
+                            "size_before_apply": 1037766
+                        },
+                        {
+                            "crc_xxhashct": 1321506167,
+                            "filesize": 2055,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/BugFix.astc.bpc.tmb",
+                            "size_after_apply": 5107,
+                            "size_before_apply": 4479
+                        },
+                        {
+                            "crc_xxhashct": 3535536285,
+                            "filesize": 158562,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13207874,
+                            "size_before_apply": 13208508
+                        },
+                        {
+                            "crc_xxhashct": 4292481671,
+                            "filesize": 105422,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_interiors.astc.bpc",
+                            "size_after_apply": 95021489,
+                            "size_before_apply": 95115386
+                        },
+                        {
+                            "crc_xxhashct": 4136134227,
+                            "filesize": 71704,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_interiors.astc.bpc.tmb",
+                            "size_after_apply": 337407,
+                            "size_before_apply": 337834
+                        },
+                        {
+                            "crc_xxhashct": 3513694912,
+                            "filesize": 19547,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_patent.astc.bpc",
+                            "size_after_apply": 9770049,
+                            "size_before_apply": 9856047
+                        },
+                        {
+                            "crc_xxhashct": 3005254939,
+                            "filesize": 13623,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_patent.astc.bpc.tmb",
+                            "size_after_apply": 66084,
+                            "size_before_apply": 66298
+                        }
+                    ],
+                    "filesize": 396468,
+                    "link": "patches_35562_fa7171eb_1793606656345/patch_35562_fa7171eb_1793606656345_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 3454040643,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2462780271,
+                            "filesize": 127827,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/BugFix.etc2.bpc",
+                            "size_after_apply": 1134006,
+                            "size_before_apply": 1008439
+                        },
+                        {
+                            "crc_xxhashct": 193465399,
+                            "filesize": 2050,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/BugFix.etc2.bpc.tmb",
+                            "size_after_apply": 4334,
+                            "size_before_apply": 3806
+                        },
+                        {
+                            "crc_xxhashct": 3108265024,
+                            "filesize": 130152,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13555787,
+                            "size_before_apply": 13609046
+                        },
+                        {
+                            "crc_xxhashct": 4040814133,
+                            "filesize": 83860,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_interiors.etc2.bpc",
+                            "size_after_apply": 91554925,
+                            "size_before_apply": 91648822
+                        },
+                        {
+                            "crc_xxhashct": 4185215216,
+                            "filesize": 71346,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_interiors.etc2.bpc.tmb",
+                            "size_after_apply": 285337,
+                            "size_before_apply": 285696
+                        },
+                        {
+                            "crc_xxhashct": 2185379971,
+                            "filesize": 16693,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_patent.etc2.bpc",
+                            "size_after_apply": 8033819,
+                            "size_before_apply": 8111559
+                        },
+                        {
+                            "crc_xxhashct": 3265424998,
+                            "filesize": 13705,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_patent.etc2.bpc.tmb",
+                            "size_after_apply": 56438,
+                            "size_before_apply": 56619
+                        }
+                    ],
+                    "filesize": 314268,
+                    "link": "patches_35562_fa7171eb_1793606656345/patch_35562_fa7171eb_1793606656345_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 2072872738,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1134483631,
+                            "filesize": 199708,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4649944,
+                            "size_before_apply": 4649887
+                        }
+                    ],
+                    "filesize": 156935,
+                    "link": "patches_35562_fa7171eb_1793606656345/patch_35562_fa7171eb_1793606656345_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35593_d1d129cc_1793628105547",
+            "hash_commit_initial": "35562_fa7171eb_1793606656345",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 3342870622,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2380969233,
+                            "filesize": 29981332,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 101085771,
+                            "size_before_apply": 101053007
+                        }
+                    ],
+                    "filesize": 28395600,
+                    "link": "patches_35593_d1d129cc_1793628105547/patch_35593_d1d129cc_1793628105547_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 3589810694,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4129289299,
+                            "filesize": 159196,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13208508,
+                            "size_before_apply": 13207874
+                        },
+                        {
+                            "crc_xxhashct": 1041853572,
+                            "filesize": 301130,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 570431259,
+                            "size_before_apply": 570207313
+                        },
+                        {
+                            "crc_xxhashct": 12688708,
+                            "filesize": 240219,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1096248,
+                            "size_before_apply": 1095988
+                        }
+                    ],
+                    "filesize": 306571,
+                    "link": "patches_35593_d1d129cc_1793628105547/patch_35593_d1d129cc_1793628105547_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 1213844074,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1041853572,
+                            "filesize": 301130,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 570431259,
+                            "size_before_apply": 570207313
+                        },
+                        {
+                            "crc_xxhashct": 12688708,
+                            "filesize": 240219,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1096248,
+                            "size_before_apply": 1095988
+                        }
+                    ],
+                    "filesize": 150062,
+                    "link": "patches_35593_d1d129cc_1793628105547/patch_35593_d1d129cc_1793628105547_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 3823770717,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3966862415,
+                            "filesize": 6278696,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "common.bpc",
+                            "size_after_apply": 7023357,
+                            "size_before_apply": 7022968
+                        },
+                        {
+                            "crc_xxhashct": 3281970579,
+                            "filesize": 210885,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4646732,
+                            "size_before_apply": 4649944
+                        },
+                        {
+                            "crc_xxhashct": 3699950652,
+                            "filesize": 17971,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 448013,
+                            "size_before_apply": 447826
+                        },
+                        {
+                            "crc_xxhashct": 4091989783,
+                            "filesize": 16632,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 424274,
+                            "size_before_apply": 424133
+                        },
+                        {
+                            "crc_xxhashct": 346059374,
+                            "filesize": 17343,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 426905,
+                            "size_before_apply": 426731
+                        }
+                    ],
+                    "filesize": 6445625,
+                    "link": "patches_35593_d1d129cc_1793628105547/patch_35593_d1d129cc_1793628105547_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35616_bb44b3d3_1793697251034",
+            "hash_commit_initial": "35593_d1d129cc_1793628105547",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 316930427,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4266692408,
+                            "filesize": 38911972,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 101090023,
+                            "size_before_apply": 101085771
+                        }
+                    ],
+                    "filesize": 37543691,
+                    "link": "patches_35616_bb44b3d3_1793697251034/patch_35616_bb44b3d3_1793697251034_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 3835462759,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2837241756,
+                            "filesize": 183414,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13609046,
+                            "size_before_apply": 13555787
+                        }
+                    ],
+                    "filesize": 180085,
+                    "link": "patches_35616_bb44b3d3_1793697251034/patch_35616_bb44b3d3_1793697251034_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 2081759389,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3538657159,
+                            "filesize": 301200,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4644855,
+                            "size_before_apply": 4646732
+                        }
+                    ],
+                    "filesize": 240327,
+                    "link": "patches_35616_bb44b3d3_1793697251034/patch_35616_bb44b3d3_1793697251034_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35641_2a742984_1793713069512",
+            "hash_commit_initial": "35616_bb44b3d3_1793697251034",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 575346162,
+                    "files": [
+                        {
+                            "crc_xxhashct": 856793796,
+                            "filesize": 35577006,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 101109799,
+                            "size_before_apply": 101090023
+                        }
+                    ],
+                    "filesize": 34520189,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 2071310792,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3143070530,
+                            "filesize": 213833,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.etc2.bpc",
+                            "size_after_apply": 79507488,
+                            "size_before_apply": 79507627
+                        },
+                        {
+                            "crc_xxhashct": 1983318111,
+                            "filesize": 1057,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.etc2.bpc.tmb",
+                            "size_after_apply": 327124,
+                            "size_before_apply": 327124
+                        }
+                    ],
+                    "filesize": 174979,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_nologo.etc2.zip",
+                    "renames": [],
+                    "rule_file": "nologo.etc2"
+                },
+                {
+                    "crc_xxhashct": 1832339775,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4121260698,
+                            "filesize": 225228,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.astc.bpc",
+                            "size_after_apply": 108052377,
+                            "size_before_apply": 108052391
+                        },
+                        {
+                            "crc_xxhashct": 2081466394,
+                            "filesize": 1569,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.astc.bpc.tmb",
+                            "size_after_apply": 384263,
+                            "size_before_apply": 384263
+                        }
+                    ],
+                    "filesize": 191043,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_nologo.astc.zip",
+                    "renames": [],
+                    "rule_file": "nologo.astc"
+                },
+                {
+                    "crc_xxhashct": 1204145909,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1222947399,
+                            "filesize": 1245968,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01_nologo.bpc",
+                            "size_after_apply": 282244023,
+                            "size_before_apply": 282201794
+                        }
+                    ],
+                    "filesize": 1162982,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_nologo.zip",
+                    "renames": [],
+                    "rule_file": "nologo"
+                },
+                {
+                    "crc_xxhashct": 1698732389,
+                    "files": [
+                        {
+                            "crc_xxhashct": 404668790,
+                            "filesize": 2062087,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 546598316,
+                            "size_before_apply": 570431259
+                        },
+                        {
+                            "crc_xxhashct": 1952728984,
+                            "filesize": 255374,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1077451,
+                            "size_before_apply": 1096248
+                        }
+                    ],
+                    "filesize": 1912080,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 2774254684,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3108265024,
+                            "filesize": 130152,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13555787,
+                            "size_before_apply": 13609046
+                        },
+                        {
+                            "crc_xxhashct": 404668790,
+                            "filesize": 2062087,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 546598316,
+                            "size_before_apply": 570431259
+                        },
+                        {
+                            "crc_xxhashct": 1952728984,
+                            "filesize": 255374,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1077451,
+                            "size_before_apply": 1096248
+                        }
+                    ],
+                    "filesize": 2039592,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 756784386,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3103799034,
+                            "filesize": 120678,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4644632,
+                            "size_before_apply": 4644855
+                        },
+                        {
+                            "crc_xxhashct": 1594258401,
+                            "filesize": 5961,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 448145,
+                            "size_before_apply": 448013
+                        },
+                        {
+                            "crc_xxhashct": 2277609289,
+                            "filesize": 5905,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 424409,
+                            "size_before_apply": 424274
+                        },
+                        {
+                            "crc_xxhashct": 3287892839,
+                            "filesize": 5976,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 427040,
+                            "size_before_apply": 426905
+                        },
+                        {
+                            "crc_xxhashct": 2894579773,
+                            "filesize": 37937546,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_collision.bpc",
+                            "size_after_apply": 37935804,
+                            "size_before_apply": 34796463
+                        },
+                        {
+                            "crc_xxhashct": 1746601662,
+                            "filesize": 17801832,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "resources/video/video.zip",
+                            "size_after_apply": 98186188,
+                            "size_before_apply": 97919563
+                        }
+                    ],
+                    "filesize": 53721464,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                },
+                {
+                    "crc_xxhashct": 646525184,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1719265719,
+                            "filesize": 1241425,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01.bpc",
+                            "size_after_apply": 283748600,
+                            "size_before_apply": 283704212
+                        }
+                    ],
+                    "filesize": 1162952,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_with.logo.zip",
+                    "renames": [],
+                    "rule_file": "with.logo"
+                },
+                {
+                    "crc_xxhashct": 1846002794,
+                    "files": [
+                        {
+                            "crc_xxhashct": 196459787,
+                            "filesize": 237939,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.astc.bpc",
+                            "size_after_apply": 109568448,
+                            "size_before_apply": 109568461
+                        },
+                        {
+                            "crc_xxhashct": 533020804,
+                            "filesize": 1313,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.astc.bpc.tmb",
+                            "size_after_apply": 430403,
+                            "size_before_apply": 430403
+                        }
+                    ],
+                    "filesize": 194278,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_with.logo.astc.zip",
+                    "renames": [],
+                    "rule_file": "with.logo.astc"
+                },
+                {
+                    "crc_xxhashct": 1600585891,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1244102010,
+                            "filesize": 227638,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.etc2.bpc",
+                            "size_after_apply": 81647117,
+                            "size_before_apply": 81647247
+                        },
+                        {
+                            "crc_xxhashct": 3173580739,
+                            "filesize": 1569,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.etc2.bpc.tmb",
+                            "size_after_apply": 366839,
+                            "size_before_apply": 366839
+                        }
+                    ],
+                    "filesize": 186824,
+                    "link": "patches_35641_2a742984_1793713069512/patch_35641_2a742984_1793713069512_with.logo.etc2.zip",
+                    "renames": [],
+                    "rule_file": "with.logo.etc2"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35680_aed134f0_1793865641869",
+            "hash_commit_initial": "35641_2a742984_1793713069512",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 2117339234,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1284549192,
+                            "filesize": 29734336,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 101128163,
+                            "size_before_apply": 101109799
+                        }
+                    ],
+                    "filesize": 28508149,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 105316097,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2988308378,
+                            "filesize": 1009320,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.etc2.bpc",
+                            "size_after_apply": 79516831,
+                            "size_before_apply": 79507488
+                        },
+                        {
+                            "crc_xxhashct": 2050515522,
+                            "filesize": 79422,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.etc2.bpc.tmb",
+                            "size_after_apply": 327121,
+                            "size_before_apply": 327124
+                        }
+                    ],
+                    "filesize": 946630,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_nologo.etc2.zip",
+                    "renames": [],
+                    "rule_file": "nologo.etc2"
+                },
+                {
+                    "crc_xxhashct": 559448918,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3692323971,
+                            "filesize": 1156689,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.astc.bpc",
+                            "size_after_apply": 108060961,
+                            "size_before_apply": 108052377
+                        },
+                        {
+                            "crc_xxhashct": 1865462681,
+                            "filesize": 96620,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01_nologo.astc.bpc.tmb",
+                            "size_after_apply": 384261,
+                            "size_before_apply": 384263
+                        }
+                    ],
+                    "filesize": 1100112,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_nologo.astc.zip",
+                    "renames": [],
+                    "rule_file": "nologo.astc"
+                },
+                {
+                    "crc_xxhashct": 3473024612,
+                    "files": [
+                        {
+                            "crc_xxhashct": 797203085,
+                            "filesize": 5401828,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01_nologo.bpc",
+                            "size_after_apply": 282475907,
+                            "size_before_apply": 282244023
+                        }
+                    ],
+                    "filesize": 5294261,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_nologo.zip",
+                    "renames": [],
+                    "rule_file": "nologo"
+                },
+                {
+                    "crc_xxhashct": 2785943853,
+                    "files": [
+                        {
+                            "crc_xxhashct": 492994837,
+                            "filesize": 7393,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Cyberfarm.astc.bpc",
+                            "size_after_apply": 7771079,
+                            "size_before_apply": 8435119
+                        },
+                        {
+                            "crc_xxhashct": 1288486611,
+                            "filesize": 6196,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Cyberfarm.astc.bpc.tmb",
+                            "size_after_apply": 19488,
+                            "size_before_apply": 20362
+                        },
+                        {
+                            "crc_xxhashct": 4153619125,
+                            "filesize": 1082670,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 544577885,
+                            "size_before_apply": 546598316
+                        },
+                        {
+                            "crc_xxhashct": 2393484048,
+                            "filesize": 262088,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1071885,
+                            "size_before_apply": 1077451
+                        }
+                    ],
+                    "filesize": 927417,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 1112550779,
+                    "files": [
+                        {
+                            "crc_xxhashct": 603883819,
+                            "filesize": 9874,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Cyberfarm.etc2.bpc",
+                            "size_after_apply": 8509176,
+                            "size_before_apply": 9084302
+                        },
+                        {
+                            "crc_xxhashct": 4283697962,
+                            "filesize": 6025,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Cyberfarm.etc2.bpc.tmb",
+                            "size_after_apply": 16494,
+                            "size_before_apply": 17220
+                        },
+                        {
+                            "crc_xxhashct": 2837241756,
+                            "filesize": 183414,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13609046,
+                            "size_before_apply": 13555787
+                        },
+                        {
+                            "crc_xxhashct": 4153619125,
+                            "filesize": 1082670,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 544577885,
+                            "size_before_apply": 546598316
+                        },
+                        {
+                            "crc_xxhashct": 2393484048,
+                            "filesize": 262088,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1071885,
+                            "size_before_apply": 1077451
+                        }
+                    ],
+                    "filesize": 1109816,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 4221923968,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2659255347,
+                            "filesize": 6278705,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "common.bpc",
+                            "size_after_apply": 7023366,
+                            "size_before_apply": 7023357
+                        },
+                        {
+                            "crc_xxhashct": 1990285865,
+                            "filesize": 145072,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4644318,
+                            "size_before_apply": 4644632
+                        },
+                        {
+                            "crc_xxhashct": 1212464134,
+                            "filesize": 12973,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 448147,
+                            "size_before_apply": 448145
+                        },
+                        {
+                            "crc_xxhashct": 3332053632,
+                            "filesize": 12280,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 424414,
+                            "size_before_apply": 424409
+                        },
+                        {
+                            "crc_xxhashct": 2140494957,
+                            "filesize": 7881,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 427045,
+                            "size_before_apply": 427040
+                        },
+                        {
+                            "crc_xxhashct": 2495636921,
+                            "filesize": 37236,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/BugFix.bpc",
+                            "size_after_apply": 3424090,
+                            "size_before_apply": 3424044
+                        },
+                        {
+                            "crc_xxhashct": 1983041912,
+                            "filesize": 15313102,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/Roads3-0.bpc",
+                            "size_after_apply": 267426660,
+                            "size_before_apply": 267412233
+                        },
+                        {
+                            "crc_xxhashct": 1864090954,
+                            "filesize": 8728,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_bp_events.bpc",
+                            "size_after_apply": 12674942,
+                            "size_before_apply": 12674893
+                        },
+                        {
+                            "crc_xxhashct": 3797644214,
+                            "filesize": 1309100,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_collision.bpc",
+                            "size_after_apply": 37933353,
+                            "size_before_apply": 37935804
+                        },
+                        {
+                            "crc_xxhashct": 3528168723,
+                            "filesize": 403181,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_map_00.bpc",
+                            "size_after_apply": 64065714,
+                            "size_before_apply": 63998696
+                        },
+                        {
+                            "crc_xxhashct": 2160701972,
+                            "filesize": 215854,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_map_01.bpc",
+                            "size_after_apply": 101533451,
+                            "size_before_apply": 101623352
+                        }
+                    ],
+                    "filesize": 22201814,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                },
+                {
+                    "crc_xxhashct": 2826189552,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1367209888,
+                            "filesize": 5488533,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01.bpc",
+                            "size_after_apply": 283987883,
+                            "size_before_apply": 283748600
+                        }
+                    ],
+                    "filesize": 5385097,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_with.logo.zip",
+                    "renames": [],
+                    "rule_file": "with.logo"
+                },
+                {
+                    "crc_xxhashct": 3016277302,
+                    "files": [
+                        {
+                            "crc_xxhashct": 555009824,
+                            "filesize": 1188666,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.astc.bpc",
+                            "size_after_apply": 109575559,
+                            "size_before_apply": 109568448
+                        },
+                        {
+                            "crc_xxhashct": 3104384367,
+                            "filesize": 107305,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.astc.bpc.tmb",
+                            "size_after_apply": 430400,
+                            "size_before_apply": 430403
+                        }
+                    ],
+                    "filesize": 1123933,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_with.logo.astc.zip",
+                    "renames": [],
+                    "rule_file": "with.logo.astc"
+                },
+                {
+                    "crc_xxhashct": 2002300940,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3871600166,
+                            "filesize": 1015211,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.etc2.bpc",
+                            "size_after_apply": 81655074,
+                            "size_before_apply": 81647117
+                        },
+                        {
+                            "crc_xxhashct": 2648200136,
+                            "filesize": 85861,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/br_tex_cars_01.etc2.bpc.tmb",
+                            "size_after_apply": 366836,
+                            "size_before_apply": 366839
+                        }
+                    ],
+                    "filesize": 942857,
+                    "link": "patches_35680_aed134f0_1793865641869/patch_35680_aed134f0_1793865641869_with.logo.etc2.zip",
+                    "renames": [],
+                    "rule_file": "with.logo.etc2"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35700_9eaf260b_1793882227947",
+            "hash_commit_initial": "35680_aed134f0_1793865641869",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 3795750087,
+                    "files": [
+                        {
+                            "crc_xxhashct": 128290341,
+                            "filesize": 50941940,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 118900484,
+                            "size_before_apply": 101128163
+                        }
+                    ],
+                    "filesize": 49131339,
+                    "link": "patches_35700_9eaf260b_1793882227947/patch_35700_9eaf260b_1793882227947_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 2095477149,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2916913530,
+                            "filesize": 606266,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01_nologo.bpc",
+                            "size_after_apply": 282476296,
+                            "size_before_apply": 282475907
+                        }
+                    ],
+                    "filesize": 534241,
+                    "link": "patches_35700_9eaf260b_1793882227947/patch_35700_9eaf260b_1793882227947_nologo.zip",
+                    "renames": [],
+                    "rule_file": "nologo"
+                },
+                {
+                    "crc_xxhashct": 1990005989,
+                    "files": [
+                        {
+                            "crc_xxhashct": 982043848,
+                            "filesize": 633385,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 544478455,
+                            "size_before_apply": 544577885
+                        },
+                        {
+                            "crc_xxhashct": 3634293278,
+                            "filesize": 233257,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1071878,
+                            "size_before_apply": 1071885
+                        }
+                    ],
+                    "filesize": 443976,
+                    "link": "patches_35700_9eaf260b_1793882227947/patch_35700_9eaf260b_1793882227947_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 1744556246,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3108265024,
+                            "filesize": 130152,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13555787,
+                            "size_before_apply": 13609046
+                        },
+                        {
+                            "crc_xxhashct": 982043848,
+                            "filesize": 633385,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 544478455,
+                            "size_before_apply": 544577885
+                        },
+                        {
+                            "crc_xxhashct": 3634293278,
+                            "filesize": 233257,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1071878,
+                            "size_before_apply": 1071885
+                        }
+                    ],
+                    "filesize": 571488,
+                    "link": "patches_35700_9eaf260b_1793882227947/patch_35700_9eaf260b_1793882227947_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 3486530244,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3093561143,
+                            "filesize": 6255679,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "common.bpc",
+                            "size_after_apply": 7023370,
+                            "size_before_apply": 7023366
+                        },
+                        {
+                            "crc_xxhashct": 3896909256,
+                            "filesize": 94519,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4630735,
+                            "size_before_apply": 4644318
+                        },
+                        {
+                            "crc_xxhashct": 4074491371,
+                            "filesize": 3547,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 448321,
+                            "size_before_apply": 448147
+                        },
+                        {
+                            "crc_xxhashct": 878888702,
+                            "filesize": 3494,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 424588,
+                            "size_before_apply": 424414
+                        },
+                        {
+                            "crc_xxhashct": 1336245004,
+                            "filesize": 3565,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 427219,
+                            "size_before_apply": 427045
+                        }
+                    ],
+                    "filesize": 6285489,
+                    "link": "patches_35700_9eaf260b_1793882227947/patch_35700_9eaf260b_1793882227947_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                },
+                {
+                    "crc_xxhashct": 3366635399,
+                    "files": [
+                        {
+                            "crc_xxhashct": 965119455,
+                            "filesize": 609284,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01.bpc",
+                            "size_after_apply": 283988434,
+                            "size_before_apply": 283987883
+                        }
+                    ],
+                    "filesize": 535034,
+                    "link": "patches_35700_9eaf260b_1793882227947/patch_35700_9eaf260b_1793882227947_with.logo.zip",
+                    "renames": [],
+                    "rule_file": "with.logo"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35767_042d1938_1793946686992",
+            "hash_commit_initial": "35700_9eaf260b_1793882227947",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 1532568879,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2224846549,
+                            "filesize": 47809019,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 118907348,
+                            "size_before_apply": 118900484
+                        }
+                    ],
+                    "filesize": 46011706,
+                    "link": "patches_35767_042d1938_1793946686992/patch_35767_042d1938_1793946686992_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 2287748653,
+                    "files": [
+                        {
+                            "crc_xxhashct": 791885695,
+                            "filesize": 829701,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01_nologo.bpc",
+                            "size_after_apply": 282682942,
+                            "size_before_apply": 282476296
+                        }
+                    ],
+                    "filesize": 753530,
+                    "link": "patches_35767_042d1938_1793946686992/patch_35767_042d1938_1793946686992_nologo.zip",
+                    "renames": [],
+                    "rule_file": "nologo"
+                },
+                {
+                    "crc_xxhashct": 3591694675,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3535536285,
+                            "filesize": 158562,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13207874,
+                            "size_before_apply": 13208508
+                        },
+                        {
+                            "crc_xxhashct": 414220733,
+                            "filesize": 229543,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 544493959,
+                            "size_before_apply": 544478455
+                        },
+                        {
+                            "crc_xxhashct": 4220643937,
+                            "filesize": 170170,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1072282,
+                            "size_before_apply": 1071878
+                        }
+                    ],
+                    "filesize": 263417,
+                    "link": "patches_35767_042d1938_1793946686992/patch_35767_042d1938_1793946686992_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 1704058975,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2837241756,
+                            "filesize": 183414,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13609046,
+                            "size_before_apply": 13555787
+                        },
+                        {
+                            "crc_xxhashct": 414220733,
+                            "filesize": 229543,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 544493959,
+                            "size_before_apply": 544478455
+                        },
+                        {
+                            "crc_xxhashct": 4220643937,
+                            "filesize": 170170,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1072282,
+                            "size_before_apply": 1071878
+                        }
+                    ],
+                    "filesize": 287930,
+                    "link": "patches_35767_042d1938_1793946686992/patch_35767_042d1938_1793946686992_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 1274714833,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1601993457,
+                            "filesize": 88990,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4631386,
+                            "size_before_apply": 4630735
+                        },
+                        {
+                            "crc_xxhashct": 2662997788,
+                            "filesize": 29086,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 449508,
+                            "size_before_apply": 448321
+                        },
+                        {
+                            "crc_xxhashct": 3928230158,
+                            "filesize": 20687,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 425739,
+                            "size_before_apply": 424588
+                        },
+                        {
+                            "crc_xxhashct": 3975496535,
+                            "filesize": 22709,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 428401,
+                            "size_before_apply": 427219
+                        }
+                    ],
+                    "filesize": 110734,
+                    "link": "patches_35767_042d1938_1793946686992/patch_35767_042d1938_1793946686992_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                },
+                {
+                    "crc_xxhashct": 3021688645,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1459494228,
+                            "filesize": 830434,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "mesh/br_cars_01.bpc",
+                            "size_after_apply": 284192795,
+                            "size_before_apply": 283988434
+                        }
+                    ],
+                    "filesize": 751748,
+                    "link": "patches_35767_042d1938_1793946686992/patch_35767_042d1938_1793946686992_with.logo.zip",
+                    "renames": [],
+                    "rule_file": "with.logo"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35767_23616f3f_1793967285888",
+            "hash_commit_initial": "35767_042d1938_1793946686992",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 511809898,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4252169579,
+                            "filesize": 50931977,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 118951204,
+                            "size_before_apply": 118907348
+                        }
+                    ],
+                    "filesize": 49120586,
+                    "link": "patches_35767_23616f3f_1793967285888/patch_35767_23616f3f_1793967285888_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 654807109,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4129289299,
+                            "filesize": 159196,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13208508,
+                            "size_before_apply": 13207874
+                        },
+                        {
+                            "crc_xxhashct": 72838626,
+                            "filesize": 2783420,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 554059558,
+                            "size_before_apply": 544493959
+                        },
+                        {
+                            "crc_xxhashct": 1602857996,
+                            "filesize": 257923,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1081074,
+                            "size_before_apply": 1072282
+                        }
+                    ],
+                    "filesize": 2720272,
+                    "link": "patches_35767_23616f3f_1793967285888/patch_35767_23616f3f_1793967285888_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 3605591148,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3108265024,
+                            "filesize": 130152,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13555787,
+                            "size_before_apply": 13609046
+                        },
+                        {
+                            "crc_xxhashct": 72838626,
+                            "filesize": 2783420,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 554059558,
+                            "size_before_apply": 544493959
+                        },
+                        {
+                            "crc_xxhashct": 1602857996,
+                            "filesize": 257923,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1081074,
+                            "size_before_apply": 1072282
+                        }
+                    ],
+                    "filesize": 2691275,
+                    "link": "patches_35767_23616f3f_1793967285888/patch_35767_23616f3f_1793967285888_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 1108340589,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1256608291,
+                            "filesize": 210047,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4631579,
+                            "size_before_apply": 4631386
+                        },
+                        {
+                            "crc_xxhashct": 2054094421,
+                            "filesize": 7973,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 449517,
+                            "size_before_apply": 449508
+                        },
+                        {
+                            "crc_xxhashct": 2409326698,
+                            "filesize": 11056,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 425740,
+                            "size_before_apply": 425739
+                        },
+                        {
+                            "crc_xxhashct": 3304676075,
+                            "filesize": 6688,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 428392,
+                            "size_before_apply": 428401
+                        }
+                    ],
+                    "filesize": 190240,
+                    "link": "patches_35767_23616f3f_1793967285888/patch_35767_23616f3f_1793967285888_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35767_23616f3f_1793974007756",
+            "hash_commit_initial": "35767_23616f3f_1793967285888",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 5244401,
+                    "files": [
+                        {
+                            "crc_xxhashct": 414220733,
+                            "filesize": 659154,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 544493959,
+                            "size_before_apply": 554059558
+                        },
+                        {
+                            "crc_xxhashct": 4220643937,
+                            "filesize": 250165,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1072282,
+                            "size_before_apply": 1081074
+                        }
+                    ],
+                    "filesize": 510202,
+                    "link": "patches_35767_23616f3f_1793974007756/patch_35767_23616f3f_1793974007756_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 3549892181,
+                    "files": [
+                        {
+                            "crc_xxhashct": 414220733,
+                            "filesize": 659154,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 544493959,
+                            "size_before_apply": 554059558
+                        },
+                        {
+                            "crc_xxhashct": 4220643937,
+                            "filesize": 250165,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1072282,
+                            "size_before_apply": 1081074
+                        }
+                    ],
+                    "filesize": 510202,
+                    "link": "patches_35767_23616f3f_1793974007756/patch_35767_23616f3f_1793974007756_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 3000631001,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2001913062,
+                            "filesize": 87110,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4631581,
+                            "size_before_apply": 4631579
+                        },
+                        {
+                            "crc_xxhashct": 3112838224,
+                            "filesize": 8606,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 449520,
+                            "size_before_apply": 449517
+                        },
+                        {
+                            "crc_xxhashct": 1377549695,
+                            "filesize": 8501,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 425745,
+                            "size_before_apply": 425740
+                        },
+                        {
+                            "crc_xxhashct": 3718083873,
+                            "filesize": 8592,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 428396,
+                            "size_before_apply": 428392
+                        }
+                    ],
+                    "filesize": 46379,
+                    "link": "patches_35767_23616f3f_1793974007756/patch_35767_23616f3f_1793974007756_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35767_3770a663_1794207506155",
+            "hash_commit_initial": "35767_23616f3f_1793974007756",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 122846357,
+                    "files": [
+                        {
+                            "crc_xxhashct": 634620885,
+                            "filesize": 36451580,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 118952656,
+                            "size_before_apply": 118951204
+                        }
+                    ],
+                    "filesize": 34752168,
+                    "link": "patches_35767_3770a663_1794207506155/patch_35767_3770a663_1794207506155_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 3058096206,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3535536285,
+                            "filesize": 158562,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13207874,
+                            "size_before_apply": 13208508
+                        }
+                    ],
+                    "filesize": 155572,
+                    "link": "patches_35767_3770a663_1794207506155/patch_35767_3770a663_1794207506155_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 3835462759,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2837241756,
+                            "filesize": 183414,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.etc2.bpc",
+                            "size_after_apply": 13609046,
+                            "size_before_apply": 13555787
+                        }
+                    ],
+                    "filesize": 180085,
+                    "link": "patches_35767_3770a663_1794207506155/patch_35767_3770a663_1794207506155_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 2933547120,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3912550078,
+                            "filesize": 185951,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4632054,
+                            "size_before_apply": 4631581
+                        },
+                        {
+                            "crc_xxhashct": 1460703923,
+                            "filesize": 3469,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 449523,
+                            "size_before_apply": 449520
+                        },
+                        {
+                            "crc_xxhashct": 3660350684,
+                            "filesize": 3373,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 425747,
+                            "size_before_apply": 425745
+                        },
+                        {
+                            "crc_xxhashct": 334694483,
+                            "filesize": 3464,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 428398,
+                            "size_before_apply": 428396
+                        }
+                    ],
+                    "filesize": 149885,
+                    "link": "patches_35767_3770a663_1794207506155/patch_35767_3770a663_1794207506155_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35767_c404760a_1794224136087",
+            "hash_commit_initial": "35767_3770a663_1794207506155",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 393534831,
+                    "files": [
+                        {
+                            "crc_xxhashct": 927520630,
+                            "filesize": 56835365,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 118717832,
+                            "size_before_apply": 118952656
+                        }
+                    ],
+                    "filesize": 54968381,
+                    "link": "patches_35767_c404760a_1794224136087/patch_35767_c404760a_1794224136087_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 3894466731,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1502155347,
+                            "filesize": 2828219,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 554500365,
+                            "size_before_apply": 544493959
+                        },
+                        {
+                            "crc_xxhashct": 2102908172,
+                            "filesize": 259312,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1081429,
+                            "size_before_apply": 1072282
+                        }
+                    ],
+                    "filesize": 2606146,
+                    "link": "patches_35767_c404760a_1794224136087/patch_35767_c404760a_1794224136087_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 2790464531,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1502155347,
+                            "filesize": 2828219,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 554500365,
+                            "size_before_apply": 544493959
+                        },
+                        {
+                            "crc_xxhashct": 2102908172,
+                            "filesize": 259312,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1081429,
+                            "size_before_apply": 1072282
+                        }
+                    ],
+                    "filesize": 2606146,
+                    "link": "patches_35767_c404760a_1794224136087/patch_35767_c404760a_1794224136087_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 439021167,
+                    "files": [
+                        {
+                            "crc_xxhashct": 716546605,
+                            "filesize": 104801,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4368607,
+                            "size_before_apply": 4632054
+                        }
+                    ],
+                    "filesize": 70380,
+                    "link": "patches_35767_c404760a_1794224136087/patch_35767_c404760a_1794224136087_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35935_2ba10254_1794232535780",
+            "hash_commit_initial": "35767_c404760a_1794224136087",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 972066262,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1869294564,
+                            "filesize": 36478469,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 118718532,
+                            "size_before_apply": 118717832
+                        }
+                    ],
+                    "filesize": 34764965,
+                    "link": "patches_35935_2ba10254_1794232535780/patch_35935_2ba10254_1794232535780_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 1539929289,
+                    "files": [
+                        {
+                            "crc_xxhashct": 4129289299,
+                            "filesize": 159196,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/Event_Halloween26.astc.bpc",
+                            "size_after_apply": 13208508,
+                            "size_before_apply": 13207874
+                        },
+                        {
+                            "crc_xxhashct": 3259479464,
+                            "filesize": 584645,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 544934766,
+                            "size_before_apply": 554500365
+                        },
+                        {
+                            "crc_xxhashct": 1996046807,
+                            "filesize": 250510,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1072637,
+                            "size_before_apply": 1081429
+                        }
+                    ],
+                    "filesize": 598018,
+                    "link": "patches_35935_2ba10254_1794232535780/patch_35935_2ba10254_1794232535780_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 382942789,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3259479464,
+                            "filesize": 584645,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 544934766,
+                            "size_before_apply": 554500365
+                        },
+                        {
+                            "crc_xxhashct": 1996046807,
+                            "filesize": 250510,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1072637,
+                            "size_before_apply": 1081429
+                        }
+                    ],
+                    "filesize": 441509,
+                    "link": "patches_35935_2ba10254_1794232535780/patch_35935_2ba10254_1794232535780_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 2387439063,
+                    "files": [
+                        {
+                            "crc_xxhashct": 444795132,
+                            "filesize": 6248000,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "common.bpc",
+                            "size_after_apply": 7023371,
+                            "size_before_apply": 7023370
+                        },
+                        {
+                            "crc_xxhashct": 2310020183,
+                            "filesize": 7956,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 449520,
+                            "size_before_apply": 449523
+                        },
+                        {
+                            "crc_xxhashct": 3967515450,
+                            "filesize": 7222,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 425746,
+                            "size_before_apply": 425747
+                        },
+                        {
+                            "crc_xxhashct": 3814990756,
+                            "filesize": 3883,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 428398,
+                            "size_before_apply": 428398
+                        }
+                    ],
+                    "filesize": 6227303,
+                    "link": "patches_35935_2ba10254_1794232535780/patch_35935_2ba10254_1794232535780_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35935_68aeb9de_1794299860590",
+            "hash_commit_initial": "35935_2ba10254_1794232535780",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 615014316,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3906497414,
+                            "filesize": 35159383,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "launcher.apk",
+                            "size_after_apply": 118715928,
+                            "size_before_apply": 118718532
+                        }
+                    ],
+                    "filesize": 33481552,
+                    "link": "patches_35935_68aeb9de_1794299860590/patch_35935_68aeb9de_1794299860590_android.site.zip",
+                    "renames": [],
+                    "rule_file": "android.site"
+                },
+                {
+                    "crc_xxhashct": 3930949474,
+                    "files": [
+                        {
+                            "crc_xxhashct": 3885179543,
+                            "filesize": 108827,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "gui.bpc",
+                            "size_after_apply": 4368611,
+                            "size_before_apply": 4368607
+                        },
+                        {
+                            "crc_xxhashct": 296022047,
+                            "filesize": 56364,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 447310,
+                            "size_before_apply": 449520
+                        },
+                        {
+                            "crc_xxhashct": 2642636819,
+                            "filesize": 52236,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 423982,
+                            "size_before_apply": 425746
+                        },
+                        {
+                            "crc_xxhashct": 328261588,
+                            "filesize": 54150,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 426536,
+                            "size_before_apply": 428398
+                        }
+                    ],
+                    "filesize": 226533,
+                    "link": "patches_35935_68aeb9de_1794299860590/patch_35935_68aeb9de_1794299860590_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        },
+        {
+            "folders": [],
+            "format_version": "1.0",
+            "hash_commit_final": "35935_68aeb9de_1794313363119",
+            "hash_commit_initial": "35935_68aeb9de_1794299860590",
+            "subpatches": [
+                {
+                    "crc_xxhashct": 152898128,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1970268256,
+                            "filesize": 14140479,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc",
+                            "size_after_apply": 523180614,
+                            "size_before_apply": 544934766
+                        },
+                        {
+                            "crc_xxhashct": 772441165,
+                            "filesize": 247189,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.astc.bpc.tmb",
+                            "size_after_apply": 1072428,
+                            "size_before_apply": 1072637
+                        }
+                    ],
+                    "filesize": 13813224,
+                    "link": "patches_35935_68aeb9de_1794313363119/patch_35935_68aeb9de_1794313363119_astc.zip",
+                    "renames": [],
+                    "rule_file": "astc"
+                },
+                {
+                    "crc_xxhashct": 1867852716,
+                    "files": [
+                        {
+                            "crc_xxhashct": 1970268256,
+                            "filesize": 14140479,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc",
+                            "size_after_apply": 523180614,
+                            "size_before_apply": 544934766
+                        },
+                        {
+                            "crc_xxhashct": 772441165,
+                            "filesize": 247189,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "textures/gui_textures.etc2.bpc.tmb",
+                            "size_after_apply": 1072428,
+                            "size_before_apply": 1072637
+                        }
+                    ],
+                    "filesize": 13813224,
+                    "link": "patches_35935_68aeb9de_1794313363119/patch_35935_68aeb9de_1794313363119_etc2.zip",
+                    "renames": [],
+                    "rule_file": "etc2"
+                },
+                {
+                    "crc_xxhashct": 2050672762,
+                    "files": [
+                        {
+                            "crc_xxhashct": 2903129230,
+                            "filesize": 43908,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/client-jsons.zip",
+                            "size_after_apply": 447078,
+                            "size_before_apply": 447310
+                        },
+                        {
+                            "crc_xxhashct": 2354935138,
+                            "filesize": 9169,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/en/client-jsons.zip",
+                            "size_after_apply": 423849,
+                            "size_before_apply": 423982
+                        },
+                        {
+                            "crc_xxhashct": 3171964320,
+                            "filesize": 44354,
+                            "is_diff": true,
+                            "is_remove": false,
+                            "path": "jsons/pt-br/client-jsons.zip",
+                            "size_after_apply": 426404,
+                            "size_before_apply": 426536
+                        }
+                    ],
+                    "filesize": 85680,
+                    "link": "patches_35935_68aeb9de_1794313363119/patch_35935_68aeb9de_1794313363119_base.zip",
+                    "renames": [],
+                    "rule_file": "base"
+                }
+            ]
+        }
+    ]
+}
